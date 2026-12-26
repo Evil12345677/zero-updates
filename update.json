@@ -1,6 +1,6 @@
 {
-  "version": "2.11",
+  "version": "2.14",
   "url": "https://raw.githubusercontent.com/Evil12345677/zero-updates/main/ojbs-toolbox-v2.11-buyer-hidden.zip",
-  "sha256": "33ac0869772918efbae82953aea1829db66743fe309773073382b21a12ed179a",
-  "notes": "auto-update polish + short usernames"
+  "sha256": "4a33936d513d17f58bd5ea5ac5ea6e9db1098b659aa8e8da565dab3ed6d2640b",
+  "notes": "update notifications + Starter/Pro rename + doctor check"
 }
